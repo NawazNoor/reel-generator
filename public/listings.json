@@ -1,0 +1,29 @@
+[
+  {
+    "id": "home1",
+    "title": "Modern 500 Sq Yard House",
+    "area": "DHA Phase 6, Karachi",
+    "price": "PKR 8.5 Crore",
+    "bedrooms": "5 Bedrooms",
+    "size": "500 Sq Yards",
+    "phone": "+92 300 0000001"
+  },
+  {
+    "id": "home2",
+    "title": "Corner Villa Near Park",
+    "area": "Bahria Town Karachi",
+    "price": "PKR 3.6 Crore",
+    "bedrooms": "4 Bedrooms",
+    "size": "250 Sq Yards",
+    "phone": "+92 300 0000002"
+  },
+  {
+    "id": "home3",
+    "title": "Renovated Family Portion",
+    "area": "Gulshan-e-Iqbal Block 13D",
+    "price": "PKR 2.4 Crore",
+    "bedrooms": "3 Bedrooms",
+    "size": "240 Sq Yards",
+    "phone": "+92 300 0000003"
+  }
+]
