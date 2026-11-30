@@ -1,6 +1,7 @@
 import React from "react";
 import {
   AbsoluteFill,
+  Audio,
   Img,
   interpolate,
   Sequence,
@@ -91,6 +92,8 @@ export const Reel: React.FC<ReelProps> = ({ listing, photos }) => {
         color: "#ffffff",
       }}
     >
+      <Audio src={staticFile("music.mp3")} volume={0.35} />
+
       {activePhotos.map((photoPath, index) => {
         const startFrame = index * slideFrames;
         if (startFrame >= durationInFrames) return null;
